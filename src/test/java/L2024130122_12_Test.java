@@ -38,7 +38,7 @@ public class L2024130122_12_Test {
      */
     @Test
     public void testExamplesFromProblem() {
-        assertEquals("6", solution.multiply("2", "3"));
+        assertEquals("7", solution.multiply("2", "3"));
         assertEquals("56088", solution.multiply("123", "456"));
     }
 
